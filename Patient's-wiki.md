@@ -1,1 +1,0 @@
-Welcome to patient's wiki.
